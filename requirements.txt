@@ -1,0 +1,6 @@
+streamlit>=1.57,<2
+groq>=0.15,<2
+chromadb>=1.0,<2
+sentence-transformers>=3.4,<6
+pypdf>=5,<7
+python-dotenv>=1,<2
